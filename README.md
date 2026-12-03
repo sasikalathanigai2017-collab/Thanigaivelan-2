@@ -1,2 +1,2 @@
-# Thanigaivelan-2
+# Project-
 Project for college 
